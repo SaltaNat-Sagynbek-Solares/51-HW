@@ -1,6 +1,7 @@
+
 .ball {
-    width: 100px;
-    height: 100px;
+    width: 80px;
+    height: 80px;
     border-radius: 50%;
     background-color: #46a8e6;
     display: flex;
